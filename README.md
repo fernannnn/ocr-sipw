@@ -7,7 +7,7 @@ Sistem OCR untuk mengekstrak data dari tabel **BLOK III** pada formulir statisti
 **Langkah cepat:**
 ```bash
 # 1. Clone atau download project
-git clone https://github.com/zulilmiihsn/ocr-sipw.git
+git clone https://github.com/fernannnn/ocr-sipw
 cd ocr-sipw
 
 # 2. Buat virtual environment (disarankan)
