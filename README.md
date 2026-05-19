@@ -75,10 +75,6 @@ Jika aplikasi tidak muncul atau ada error:
    - **Aplikasi tidak muncul:** Cek error message di terminal, pastikan PyQt5 terinstall
    - **Model OCR tidak load:** Pastikan koneksi internet aktif (untuk download model pertama kali)
 
-4. **Butuh bantuan lebih lanjut?**
-   - Cek [Issues di GitHub](https://github.com/zulilmiihsn/ocr-sipw/issues)
-   - Buat issue baru jika masalah belum teratasi
-
 ## ✨ Fitur Utama
 
 ### 🎨 GUI Application
@@ -140,16 +136,3 @@ pip install -r requirements.txt
 4. Periksa dan edit hasil di tabel jika perlu
 5. Export hasil ke format yang diinginkan (Excel, CSV, JSON, atau HTML)
 
-## 👨‍💻 Author
-
-**PKL FILKOM UB**
-- GitHub: [@zulilmiihsn](https://github.com/zulilmiihsn)
-- Repository: [ocr-sipw](https://github.com/zulilmiihsn/ocr-sipw)
-
-## 📜 License
-
-MIT License
-
----
-
-Made with ❤️ by PKL FILKOM UB
